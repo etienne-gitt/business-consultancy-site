@@ -1,0 +1,46 @@
+.logo{
+    background-image: url(../header/image/logo.jpg);
+    width: 59px;
+    height: 59px;
+    background-size: cover;
+}
+.top-bar{
+    width: 1381px;
+    height: 86px;
+    background-color: rgba(0, 123, 224, 0.17);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 30px;
+    .logo_name{
+        margin-left: 5px;
+        font-weight: bold;
+    }
+}
+.right{
+    margin-right: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    h1{
+        font-size: 20px;
+        font-weight: bold;
+        margin-left: 6px;
+        margin-top: 30px;
+    }
+    .profil_pic{
+        width: 58px;
+        height: 58px;
+        border-radius: 100px;
+        background-color: #032B44;
+        background-image: url(../header/image/profile.jpeg);
+        background-size: cover;
+    }
+}

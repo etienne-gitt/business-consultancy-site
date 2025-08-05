@@ -1,0 +1,36 @@
+*{
+    color: white;
+}
+footer{
+    width: 1440px;
+    height: 314;
+    padding-left: 95px;
+    padding-right: 95px;
+    padding-bottom: 56px;
+    padding-top: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    .detail_footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+.get-to{
+    margin-left: 265px;
+    .social-medai{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-top: 25px;
+        a{
+            margin-right: 30px;
+        }
+    }
+}
